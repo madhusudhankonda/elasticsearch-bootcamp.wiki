@@ -22,8 +22,3 @@ Go to bin directory and issue the follow command: `./elasticsearch` (for *nix ba
 ## Running 
 
 Once the elasticsearch is up and running, go to bin directory and issue the follow command: `./kibana` (for *nix based OSs)
-
-
-## Running the Elasticsearch 
-
-Go to bin directory and issue the follow command: `./elasticsearch` (for *nix based OSs)
