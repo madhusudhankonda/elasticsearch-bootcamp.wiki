@@ -1,5 +1,12 @@
 # Elasticsearch 
 
+- [Installing Elasticsearch by Downloading Binary](#Binary-Installation)
+- [Running the Elasticsearch](#Running-the-Elasticsearch )
+
+# Kibana 
+- [Installing Kibana by Downloading Binary](#Kibana-Binary-Installation)
+- [Running Kibana UI](#Running-Kibana)
+
 ## Binary Installation
 
 1. Download the latest and greatest Elasticsearch binary from [Elasticsearch downloads](https://www.elastic.co/downloads/elasticsearch) page
@@ -11,14 +18,13 @@
 
 Go to bin directory and issue the follow command: `./elasticsearch` (for *nix based OSs)
 
-
 # Kibana 
 
-## Binary Installation
+## Kibana Binary Installation 
 
 1. Download the Kibana binary from [Elasticsearch](https://www.elastic.co/downloads/kibana) page
 2. Unzip the binary/zip to your fav folder
 
-## Running 
+## Running Kibana
 
 Once the elasticsearch is up and running, go to bin directory and issue the follow command: `./kibana` (for *nix based OSs)
