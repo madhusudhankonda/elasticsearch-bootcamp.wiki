@@ -1,7 +1,7 @@
 # Elasticsearch 
 
 - [Installing Elasticsearch by Downloading Binary](#Binary-Installation)
-- [Running the Elasticsearch](#Running-the-Elasticsearch )
+- [Running the Elasticsearch](#Running-the-Elasticsearch)
 
 # Kibana 
 - [Installing Kibana by Downloading Binary](#Kibana-Binary-Installation)
